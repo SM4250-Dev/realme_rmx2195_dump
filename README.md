@@ -1,0 +1,20 @@
+## qssi-user 11 RKQ1.201217.002 1627526670768 release-keys
+- Manufacturer: Realme
+- Platform: bengal
+- Codename: RMX2195
+- Brand: RMX2195
+- Flavor: qssi-user
+- Release Version: 11
+- Kernel Version: 4.19.152
+- Id: RKQ1.201217.002
+- Incremental: 1627526670768
+- Tags: release-keys
+- CPU Abilist: arm64-v8a,armeabi-v7a,armeabi
+- A/B Device: false
+- Treble Device: true
+- Locale: en-US
+- Screen Density: undefined
+- Fingerprint: qti/bengal/bengal:11/RKQ1.201217.002/1627526670768:user/release-keys
+- OTA version: 
+- Branch: qssi-user-11-RKQ1.201217.002-1627526670768-release-keys
+- Repo: RMX2195_dump
