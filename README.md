@@ -1,0 +1,14 @@
+# qssi-user 11 RKQ1.201217.002 1663163315605 release-keys
+- manufacturer: realme
+- platform: bengal
+- codename: RECE4244
+- flavor: qssi-user
+- release: 11
+- id: RKQ1.201217.002
+- incremental: 1663163315605
+- tags: release-keys
+- fingerprint: realme/RMX2195/RECE4244:11/RKQ1.201217.002/1663168582800:user/release-keys
+- is_ab: false
+- brand: realme
+- branch: qssi-user-11-RKQ1.201217.002-1663163315605-release-keys
+- repo: realme_rece4244_dump
